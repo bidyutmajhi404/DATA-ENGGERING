@@ -1,0 +1,8 @@
+1) Python :-https://youtu.be/ZvU7lupoXQE?si=DrvK3qtagFHeOM42
+2) sql:-https://youtu.be/YimMzb0mHkI?si=7HRyZ8mwVcno76Yv
+3) pyspark:-
+4)deltalake 
+5)databricks
+6)unity catelog
+7)pipelines
+8)projects
