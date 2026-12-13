@@ -7,5 +7,5 @@ for i in numbers:
         even.append(i)
     else:
         odd.append(i)
-print(odd)
-print(even)
+print("OOD NUMBERS :=>", odd)
+print(" EVEN NUMBERS :=>", even)
