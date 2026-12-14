@@ -1,3 +1,4 @@
+#010. Create a function that accepts employee records and returns employees earning more than ■50,000.
 employees = [
     {"id": 1, "name": "Rahul", "salary": 45000},
     {"id": 2, "name": "Amit", "salary": 60000},
